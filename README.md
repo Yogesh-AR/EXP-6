@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | YOGESH AR| **Reg. No.:** | 212225230312|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |01/12/2026 | **Batch / Section:** |26OD2248 |
 
 ---
 
@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/52e35f79-4b2e-4a50-9a33-4b70967bab22" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +57,13 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="930" height="577" alt="image" src="https://github.com/user-attachments/assets/b270faea-b894-48b5-874a-508a2dbb0397" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="942" height="538" alt="image" src="https://github.com/user-attachments/assets/b970cd9e-5181-42d8-a2a2-2756a8b9670b" />
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -71,35 +71,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
-### A. Positive displacement of core
+### A. Positive displacement of core and ### B. Negative displacement of core
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/f813c029-17ea-4891-a381-d12705d8b0cc" />
 
 ## FORMULA
 
@@ -111,7 +85,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/2fc418d0-ead5-4973-ae56-5be5780fa521" />
 
 **Figure 4:** LVDT characteristics
 
